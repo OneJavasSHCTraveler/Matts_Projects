@@ -1,2 +1,6 @@
-# Matts_Projects
-All projects created by "OneoftheJavas" aka Matt. These projects are posted here to be kept for archival purposes and as backups incase a drive of mine dies.
+# Welcome to Matt's Projects
+
+This GitHub page holds all of my projects.
+
+# Disclaimer
+I do not condone the copying of my projects. Please do not copy them. These are free to download and are all made by me.
